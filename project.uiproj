@@ -1,0 +1,6 @@
+{
+  "Name": "L1_Ticket_Analyzer_POC",
+  "ProjectType": "Process",
+  "Description": "L1 Practise",
+  "MainFile": "Main.xaml"
+}
